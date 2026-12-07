@@ -1,0 +1,71 @@
+name: new-energy-ai-analyst
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: new-energy-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./.docker-data/ollama:/root/.ollama
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: new-energy-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres123}
+      POSTGRES_DB: ${POSTGRES_DB:-new_energy_analyst}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./.docker-data/postgres:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-new_energy_analyst}",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+
+  neo4j:
+    image: neo4j:5.15-community
+    container_name: new-energy-neo4j
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-neo4j12345}
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - ./.docker-data/neo4j/data:/data
+      - ./.docker-data/neo4j/logs:/logs
+      - ./.docker-data/neo4j/plugins:/plugins
+    restart: unless-stopped
+
+  chromadb:
+    image: chromadb/chroma:0.5.18
+    container_name: new-energy-chromadb
+    environment:
+      IS_PERSISTENT: "TRUE"
+      ANONYMIZED_TELEMETRY: "FALSE"
+      CHROMA_HOST_ADDR: 0.0.0.0
+      CHROMA_HOST_PORT: 8000
+      CHROMA_WORKERS: 1
+      CHROMA_LOG_CONFIG: chromadb/log_config.yml
+      CHROMA_TIMEOUT_KEEP_ALIVE: 30
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./.docker-data/chromadb:/chroma/chroma
+    restart: unless-stopped

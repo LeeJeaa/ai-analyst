@@ -1,0 +1,113 @@
+nul
+**/nul
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+.venv-check/
+.env.example
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+bundle/
+
+# Node (for document generation)
+node_modules/
+package-lock.json
+!src/frontend/package-lock.json
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Model files (if any)
+*.bin
+*.pt
+*.pth
+*.h5
+*.onnx
+*.pkl
+models/*
+!models/.gitkeep
+
+# Data files
+data/raw/*
+data/processed/*
+data/output/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/output/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Test outputs
+tests/output/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project specific
+new-energy-ai-analyst/
+Week1_Report.md
+Week1_Test_Commands.md
+Week1_Summary_Report.docx
+API_Document_For_B.docx
+API_Document_For_C.docx
+generate_api_doc_b.js
+generate_api_doc_c.js
+generate_report.js
+test_output.txt
+test_result.log
+_nul
+nul
+.docker-data/
+.codex-runtime/
+data/runtime/

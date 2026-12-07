@@ -1,0 +1,945 @@
+{
+  "_custom_meta": {
+    "parsed_at": "2026-04-03T00:53:49.349336",
+    "source_file": "6月新能源车销量跟踪：表现分化，价格战或转向品质战.pdf",
+    "document_category": "行业研报",
+    "page_count": 9,
+    "parser": "marker-pdf"
+  },
+  "marker_metadata": {
+    "table_of_contents": [
+      {
+        "title": "中国汽车 China (A-share) Autos",
+        "heading_level": null,
+        "page_id": 0,
+        "polygon": [
+          [
+            35.400001525878906,
+            86.337890625
+          ],
+          [
+            234.9949951171875,
+            84.693359375
+          ],
+          [
+            234.9949951171875,
+            104.16998291015625
+          ],
+          [
+            35.400001525878906,
+            104.16998291015625
+          ]
+        ]
+      },
+      {
+        "title": "事件",
+        "heading_level": null,
+        "page_id": 0,
+        "polygon": [
+          [
+            46.853515625,
+            250.3798828125
+          ],
+          [
+            70.08000183105469,
+            250.3798828125
+          ],
+          [
+            70.08000183105469,
+            262.56658935546875
+          ],
+          [
+            46.853515625,
+            262.56658935546875
+          ]
+        ]
+      },
+      {
+        "title": "点评",
+        "heading_level": null,
+        "page_id": 0,
+        "polygon": [
+          [
+            47.7265625,
+            307.52734375
+          ],
+          [
+            70.08000183105469,
+            307.52734375
+          ],
+          [
+            70.08000183105469,
+            319.4466552734375
+          ],
+          [
+            46.5625,
+            319.4466552734375
+          ]
+        ]
+      },
+      {
+        "title": "风险",
+        "heading_level": null,
+        "page_id": 0,
+        "polygon": [
+          [
+            48.0,
+            715.6366348266602
+          ],
+          [
+            70.08000183105469,
+            714.9599609375
+          ],
+          [
+            70.08000183105469,
+            726.6766357421875
+          ],
+          [
+            47.14453125,
+            726.6766357421875
+          ]
+        ]
+      },
+      {
+        "title": "APPENDIX 1",
+        "heading_level": null,
+        "page_id": 1,
+        "polygon": [
+          [
+            26.482421875,
+            87.5712890625
+          ],
+          [
+            78.20964813232422,
+            87.5712890625
+          ],
+          [
+            78.20964813232422,
+            99.0699462890625
+          ],
+          [
+            26.482421875,
+            99.0699462890625
+          ]
+        ]
+      },
+      {
+        "title": "Summary",
+        "heading_level": null,
+        "page_id": 1,
+        "polygon": [
+          [
+            26.482421875,
+            107.716796875
+          ],
+          [
+            67.91100311279297,
+            107.716796875
+          ],
+          [
+            67.91100311279297,
+            118.02996826171875
+          ],
+          [
+            26.482421875,
+            118.02996826171875
+          ]
+        ]
+      },
+      {
+        "title": "Event",
+        "heading_level": null,
+        "page_id": 1,
+        "polygon": [
+          [
+            27.9375,
+            124.984375
+          ],
+          [
+            51.67620086669922,
+            124.984375
+          ],
+          [
+            51.67620086669922,
+            136.1500244140625
+          ],
+          [
+            26.7734375,
+            136.1500244140625
+          ]
+        ]
+      },
+      {
+        "title": "Comments",
+        "heading_level": null,
+        "page_id": 1,
+        "polygon": [
+          [
+            27.646484375,
+            196.1103515625
+          ],
+          [
+            73.13003540039062,
+            196.1103515625
+          ],
+          [
+            73.13003540039062,
+            207.19000244140625
+          ],
+          [
+            27.646484375,
+            207.19000244140625
+          ]
+        ]
+      },
+      {
+        "title": "Risks",
+        "heading_level": null,
+        "page_id": 1,
+        "polygon": [
+          [
+            27.064453125,
+            692.7587890625
+          ],
+          [
+            49.07664108276367,
+            691.1142578125
+          ],
+          [
+            49.07664108276367,
+            703.8300018310547
+          ],
+          [
+            25.900390625,
+            703.8300018310547
+          ]
+        ]
+      },
+      {
+        "title": "[Table_APPENDIX] [Table_disclaimer] 附录 APPENDIX",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            17.8799991607666,
+            62.92999267578125
+          ],
+          [
+            79.26072692871094,
+            62.92999267578125
+          ],
+          [
+            79.26072692871094,
+            77.13507080078125
+          ],
+          [
+            17.8799991607666,
+            77.13507080078125
+          ]
+        ]
+      },
+      {
+        "title": "重要信息披露",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            18.333984375,
+            80.9931640625
+          ],
+          [
+            64.55977630615234,
+            80.9931640625
+          ],
+          [
+            64.55977630615234,
+            92.519775390625
+          ],
+          [
+            17.169921875,
+            92.519775390625
+          ]
+        ]
+      },
+      {
+        "title": "IMPORTANT DISCLOSURES",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            19.200000762939453,
+            120.873046875
+          ],
+          [
+            97.6809310913086,
+            120.873046875
+          ],
+          [
+            97.6809310913086,
+            131.63775634765625
+          ],
+          [
+            18.625,
+            131.63775634765625
+          ]
+        ]
+      },
+      {
+        "title": "HTIRL 分析师认证 Analyst Certification:",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            18.04296875,
+            173.9091796875
+          ],
+          [
+            136.48928833007812,
+            172.2646484375
+          ],
+          [
+            136.48928833007812,
+            183.9971923828125
+          ],
+          [
+            16.87890625,
+            183.9971923828125
+          ]
+        ]
+      },
+      {
+        "title": "利益冲突披露 Conflict of Interest Disclosures",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            19.200000762939453,
+            355.6298828125
+          ],
+          [
+            152.7677764892578,
+            353.9853515625
+          ],
+          [
+            152.7677764892578,
+            365.5477294921875
+          ],
+          [
+            19.200000762939453,
+            365.5477294921875
+          ]
+        ]
+      },
+      {
+        "title": "评级定义(从 2020 年 7 月 1 日开始执行):",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            19.200000762939453,
+            669.32421875
+          ],
+          [
+            160.3400115966797,
+            669.32421875
+          ],
+          [
+            160.3400115966797,
+            681.0777282714844
+          ],
+          [
+            18.625,
+            681.0777282714844
+          ]
+        ]
+      },
+      {
+        "title": "分析师股票评级",
+        "heading_level": null,
+        "page_id": 2,
+        "polygon": [
+          [
+            19.200000762939453,
+            721.126953125
+          ],
+          [
+            71.63973236083984,
+            721.126953125
+          ],
+          [
+            71.63973236083984,
+            732.2197875976562
+          ],
+          [
+            18.625,
+            732.2197875976562
+          ]
+        ]
+      },
+      {
+        "title": "Ratings Definitions (from 1 Jul 2020):",
+        "heading_level": null,
+        "page_id": 3,
+        "polygon": [
+          [
+            18.916015625,
+            75.6484375
+          ],
+          [
+            141.90711975097656,
+            75.6484375
+          ],
+          [
+            141.90711975097656,
+            86.26409912109375
+          ],
+          [
+            17.751953125,
+            86.26409912109375
+          ]
+        ]
+      },
+      {
+        "title": "Analyst Stock Ratings",
+        "heading_level": null,
+        "page_id": 3,
+        "polygon": [
+          [
+            18.916015625,
+            148.830078125
+          ],
+          [
+            89.87096405029297,
+            148.830078125
+          ],
+          [
+            89.87096405029297,
+            159.5841064453125
+          ],
+          [
+            17.751953125,
+            159.5841064453125
+          ]
+        ]
+      },
+      {
+        "title": "此前的评级系统定义(直至 2020 年 6 月 30 日):",
+        "heading_level": null,
+        "page_id": 3,
+        "polygon": [
+          [
+            19.200000762939453,
+            351.5185546875
+          ],
+          [
+            177.9658660888672,
+            349.8740234375
+          ],
+          [
+            177.9658660888672,
+            362.3077392578125
+          ],
+          [
+            18.04296875,
+            362.3077392578125
+          ]
+        ]
+      },
+      {
+        "title": "Previous rating system definitions (until 30 Jun 2020):",
+        "heading_level": null,
+        "page_id": 3,
+        "polygon": [
+          [
+            19.200000762939453,
+            537.3505859375
+          ],
+          [
+            195.2100372314453,
+            537.3505859375
+          ],
+          [
+            195.2100372314453,
+            548.9441223144531
+          ],
+          [
+            18.04296875,
+            548.9441223144531
+          ]
+        ]
+      },
+      {
+        "title": "盟浪义利(FIN-ESG)数据通免责声明条款:在使用盟浪义利(FIN-ESG)数据之前,请务必仔细阅读本条款并同意本声明:",
+        "heading_level": null,
+        "page_id": 4,
+        "polygon": [
+          [
+            17.751953125,
+            117.583984375
+          ],
+          [
+            396.4991455078125,
+            117.583984375
+          ],
+          [
+            396.4991455078125,
+            129.51715087890625
+          ],
+          [
+            16.587890625,
+            129.51715087890625
+          ]
+        ]
+      },
+      {
+        "title": "重要免责声明:",
+        "heading_level": null,
+        "page_id": 4,
+        "polygon": [
+          [
+            18.916015625,
+            515.9716796875
+          ],
+          [
+            71.63973236083984,
+            515.9716796875
+          ],
+          [
+            71.63973236083984,
+            525.8897705078125
+          ],
+          [
+            17.751953125,
+            525.8897705078125
+          ]
+        ]
+      },
+      {
+        "title": "IMPORTANT DISCLAIMER",
+        "heading_level": null,
+        "page_id": 5,
+        "polygon": [
+          [
+            19.200000762939453,
+            117.583984375
+          ],
+          [
+            94.14962768554688,
+            117.583984375
+          ],
+          [
+            94.14962768554688,
+            127.19775390625
+          ],
+          [
+            18.333984375,
+            127.19775390625
+          ]
+        ]
+      },
+      {
+        "title": "分发和地区通知:",
+        "heading_level": null,
+        "page_id": 5,
+        "polygon": [
+          [
+            18.333984375,
+            488.8369140625
+          ],
+          [
+            78.71968841552734,
+            488.8369140625
+          ],
+          [
+            78.71968841552734,
+            498.6497802734375
+          ],
+          [
+            17.169921875,
+            498.6497802734375
+          ]
+        ]
+      },
+      {
+        "title": "DISTRIBUTION AND REGIONAL NOTICES",
+        "heading_level": null,
+        "page_id": 5,
+        "polygon": [
+          [
+            18.333984375,
+            753.6064453125
+          ],
+          [
+            134.158203125,
+            751.9619140625
+          ],
+          [
+            134.158203125,
+            764.1377334594727
+          ],
+          [
+            18.333984375,
+            764.1377334594727
+          ]
+        ]
+      }
+    ],
+    "page_stats": [
+      {
+        "page_id": 0,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            509
+          ],
+          [
+            "Line",
+            46
+          ],
+          [
+            "Text",
+            13
+          ],
+          [
+            "SectionHeader",
+            4
+          ],
+          [
+            "PageHeader",
+            2
+          ],
+          [
+            "Picture",
+            2
+          ],
+          [
+            "PageFooter",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 1,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            168
+          ],
+          [
+            "Line",
+            48
+          ],
+          [
+            "Text",
+            10
+          ],
+          [
+            "SectionHeader",
+            5
+          ],
+          [
+            "PageFooter",
+            2
+          ],
+          [
+            "PageHeader",
+            1
+          ],
+          [
+            "Picture",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 2,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            244
+          ],
+          [
+            "Line",
+            49
+          ],
+          [
+            "Text",
+            20
+          ],
+          [
+            "SectionHeader",
+            7
+          ],
+          [
+            "Picture",
+            1
+          ],
+          [
+            "PageFooter",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 3,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            418
+          ],
+          [
+            "TableCell",
+            65
+          ],
+          [
+            "Line",
+            54
+          ],
+          [
+            "Text",
+            24
+          ],
+          [
+            "SectionHeader",
+            4
+          ],
+          [
+            "Table",
+            3
+          ],
+          [
+            "Footnote",
+            2
+          ],
+          [
+            "TableGroup",
+            2
+          ],
+          [
+            "Picture",
+            1
+          ],
+          [
+            "PageFooter",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 4,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            233
+          ],
+          [
+            "Line",
+            50
+          ],
+          [
+            "Text",
+            11
+          ],
+          [
+            "ListItem",
+            4
+          ],
+          [
+            "SectionHeader",
+            2
+          ],
+          [
+            "Picture",
+            1
+          ],
+          [
+            "PageFooter",
+            1
+          ],
+          [
+            "ListGroup",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 5,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            287
+          ],
+          [
+            "Line",
+            53
+          ],
+          [
+            "Text",
+            15
+          ],
+          [
+            "SectionHeader",
+            3
+          ],
+          [
+            "PageFooter",
+            2
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 6,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            275
+          ],
+          [
+            "Line",
+            54
+          ],
+          [
+            "Text",
+            17
+          ],
+          [
+            "PageFooter",
+            2
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 7,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            176
+          ],
+          [
+            "Line",
+            50
+          ],
+          [
+            "Text",
+            22
+          ],
+          [
+            "Picture",
+            1
+          ],
+          [
+            "PageFooter",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      },
+      {
+        "page_id": 8,
+        "text_extraction_method": "pdftext",
+        "block_counts": [
+          [
+            "Span",
+            26
+          ],
+          [
+            "Line",
+            13
+          ],
+          [
+            "Text",
+            11
+          ],
+          [
+            "Picture",
+            1
+          ],
+          [
+            "PageFooter",
+            1
+          ]
+        ],
+        "block_metadata": {
+          "llm_request_count": 0,
+          "llm_error_count": 0,
+          "llm_tokens_used": 0,
+          "previous_text": "",
+          "previous_type": "",
+          "previous_order": 0
+        }
+      }
+    ],
+    "debug_data_path": "debug_data\\6月新能源车销量跟踪：表现分化，价格战或转向品质战"
+  }
+}
